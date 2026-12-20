@@ -71,7 +71,9 @@ Display driver: [Xinyuan-LilyGO/LilyGo-EPD47](https://github.com/Xinyuan-LilyGO/
 
 ## Video
 
-The manga reader video: *link comes soon*.
+Watch the manga reader video on YouTube: [I built my own e-ink manga reader](https://youtu.be/5CVOvLQWrCQ)
+
+[![Manga reader video](https://img.youtube.com/vi/5CVOvLQWrCQ/maxresdefault.jpg)](https://youtu.be/5CVOvLQWrCQ)
 
 ## License
 
